@@ -1,0 +1,714 @@
+{
+  "title": "Vòng 1",
+  "verificationStatus": "verified_against_source_and_answer_page",
+  "tests": [
+    {
+      "id": "test-1",
+      "title": "Bài thi số 1",
+      "subtitle": "CHỌN ĐÁP ÁN ĐÚNG",
+      "kind": "choice",
+      "instruction": "Quan sát từng hình minh họa và chọn tiếng phù hợp.",
+      "sourcePage": 6,
+      "sourceImage": "assets/page-006.jpg",
+      "answerPage": 90,
+      "questions": [
+        {
+          "id": "R1-T1-Q01",
+          "number": 1,
+          "prompt": "Quan sát hình và chọn tiếng đúng.",
+          "illustration": {
+            "page": "assets/page-006.jpg",
+            "crop": [
+              258,
+              242,
+              383,
+              352
+            ]
+          },
+          "options": [
+            {
+              "key": "A",
+              "text": "xe"
+            },
+            {
+              "key": "B",
+              "text": "ve"
+            },
+            {
+              "key": "C",
+              "text": "be"
+            },
+            {
+              "key": "D",
+              "text": "ke"
+            }
+          ],
+          "correct": "B",
+          "correctText": "ve",
+          "verificationStatus": "verified",
+          "sourcePage": 6,
+          "answerPage": 90
+        },
+        {
+          "id": "R1-T1-Q02",
+          "number": 2,
+          "prompt": "Quan sát hình và chọn tiếng đúng.",
+          "illustration": {
+            "page": "assets/page-006.jpg",
+            "crop": [
+              573,
+              246,
+              695,
+              356
+            ]
+          },
+          "options": [
+            {
+              "key": "A",
+              "text": "me"
+            },
+            {
+              "key": "B",
+              "text": "mè"
+            },
+            {
+              "key": "C",
+              "text": "mé"
+            },
+            {
+              "key": "D",
+              "text": "mẻ"
+            }
+          ],
+          "correct": "A",
+          "correctText": "me",
+          "verificationStatus": "verified",
+          "sourcePage": 6,
+          "answerPage": 90
+        },
+        {
+          "id": "R1-T1-Q03",
+          "number": 3,
+          "prompt": "Quan sát hình và chọn tiếng đúng.",
+          "illustration": {
+            "page": "assets/page-006.jpg",
+            "crop": [
+              256,
+              402,
+              383,
+              515
+            ]
+          },
+          "options": [
+            {
+              "key": "A",
+              "text": "be"
+            },
+            {
+              "key": "B",
+              "text": "bè"
+            },
+            {
+              "key": "C",
+              "text": "bé"
+            },
+            {
+              "key": "D",
+              "text": "bẻ"
+            }
+          ],
+          "correct": "B",
+          "correctText": "bè",
+          "verificationStatus": "verified",
+          "sourcePage": 6,
+          "answerPage": 90
+        },
+        {
+          "id": "R1-T1-Q04",
+          "number": 4,
+          "prompt": "Quan sát hình và chọn tiếng đúng.",
+          "illustration": {
+            "page": "assets/page-006.jpg",
+            "crop": [
+              568,
+              414,
+              694,
+              500
+            ]
+          },
+          "options": [
+            {
+              "key": "A",
+              "text": "xe"
+            },
+            {
+              "key": "B",
+              "text": "về"
+            },
+            {
+              "key": "C",
+              "text": "té"
+            },
+            {
+              "key": "D",
+              "text": "tẻ"
+            }
+          ],
+          "correct": "A",
+          "correctText": "xe",
+          "verificationStatus": "verified",
+          "sourcePage": 6,
+          "answerPage": 90
+        },
+        {
+          "id": "R1-T1-Q05",
+          "number": 5,
+          "prompt": "Quan sát hình và chọn tiếng đúng.",
+          "illustration": {
+            "page": "assets/page-006.jpg",
+            "crop": [
+              255,
+              558,
+              385,
+              676
+            ]
+          },
+          "options": [
+            {
+              "key": "A",
+              "text": "me"
+            },
+            {
+              "key": "B",
+              "text": "mè"
+            },
+            {
+              "key": "C",
+              "text": "bé"
+            },
+            {
+              "key": "D",
+              "text": "kẻ"
+            }
+          ],
+          "correct": "C",
+          "correctText": "bé",
+          "verificationStatus": "verified",
+          "sourcePage": 6,
+          "answerPage": 90
+        },
+        {
+          "id": "R1-T1-Q06",
+          "number": 6,
+          "prompt": "Quan sát hình và chọn tiếng đúng.",
+          "illustration": {
+            "page": "assets/page-006.jpg",
+            "crop": [
+              564,
+              561,
+              695,
+              675
+            ]
+          },
+          "options": [
+            {
+              "key": "A",
+              "text": "ve"
+            },
+            {
+              "key": "B",
+              "text": "vè"
+            },
+            {
+              "key": "C",
+              "text": "vé"
+            },
+            {
+              "key": "D",
+              "text": "vẽ"
+            }
+          ],
+          "correct": "C",
+          "correctText": "vé",
+          "verificationStatus": "verified",
+          "sourcePage": 6,
+          "answerPage": 90
+        },
+        {
+          "id": "R1-T1-Q07",
+          "number": 7,
+          "prompt": "Quan sát hình và chọn tiếng đúng.",
+          "illustration": {
+            "page": "assets/page-006.jpg",
+            "crop": [
+              254,
+              720,
+              384,
+              837
+            ]
+          },
+          "options": [
+            {
+              "key": "A",
+              "text": "tre"
+            },
+            {
+              "key": "B",
+              "text": "chè"
+            },
+            {
+              "key": "C",
+              "text": "khè"
+            },
+            {
+              "key": "D",
+              "text": "thẻ"
+            }
+          ],
+          "correct": "A",
+          "correctText": "tre",
+          "verificationStatus": "verified",
+          "sourcePage": 6,
+          "answerPage": 90
+        },
+        {
+          "id": "R1-T1-Q08",
+          "number": 8,
+          "prompt": "Quan sát hình và chọn tiếng đúng.",
+          "illustration": {
+            "page": "assets/page-006.jpg",
+            "crop": [
+              565,
+              722,
+              697,
+              843
+            ]
+          },
+          "options": [
+            {
+              "key": "A",
+              "text": "ve"
+            },
+            {
+              "key": "B",
+              "text": "vẽ"
+            },
+            {
+              "key": "C",
+              "text": "mẹ"
+            },
+            {
+              "key": "D",
+              "text": "bé"
+            }
+          ],
+          "correct": "B",
+          "correctText": "vẽ",
+          "verificationStatus": "verified",
+          "sourcePage": 6,
+          "answerPage": 90
+        },
+        {
+          "id": "R1-T1-Q09",
+          "number": 9,
+          "prompt": "Quan sát hình và chọn tiếng đúng.",
+          "illustration": {
+            "page": "assets/page-006.jpg",
+            "crop": [
+              254,
+              880,
+              388,
+              1005
+            ]
+          },
+          "options": [
+            {
+              "key": "A",
+              "text": "che"
+            },
+            {
+              "key": "B",
+              "text": "mè"
+            },
+            {
+              "key": "C",
+              "text": "mẹ"
+            },
+            {
+              "key": "D",
+              "text": "kẻ"
+            }
+          ],
+          "correct": "C",
+          "correctText": "mẹ",
+          "verificationStatus": "verified",
+          "sourcePage": 6,
+          "answerPage": 90
+        },
+        {
+          "id": "R1-T1-Q10",
+          "number": 10,
+          "prompt": "Quan sát hình và chọn tiếng đúng.",
+          "illustration": {
+            "page": "assets/page-006.jpg",
+            "crop": [
+              563,
+              881,
+              697,
+              1004
+            ]
+          },
+          "options": [
+            {
+              "key": "A",
+              "text": "khe"
+            },
+            {
+              "key": "B",
+              "text": "chè"
+            },
+            {
+              "key": "C",
+              "text": "nhé"
+            },
+            {
+              "key": "D",
+              "text": "thẻ"
+            }
+          ],
+          "correct": "D",
+          "correctText": "thẻ",
+          "verificationStatus": "verified",
+          "sourcePage": 6,
+          "answerPage": 90
+        }
+      ]
+    },
+    {
+      "id": "test-2",
+      "title": "Bài thi số 2",
+      "subtitle": "ĐIỀN VÀO CHỖ TRỐNG",
+      "kind": "fill",
+      "instruction": "Đọc phần chữ còn thiếu, quan sát hình và điền chữ để hoàn thành từ hoặc cụm từ.",
+      "sourcePage": 7,
+      "sourceImage": "assets/page-007.jpg",
+      "answerPage": 90,
+      "questions": [
+        {
+          "id": "R1-T2-Q01",
+          "number": 1,
+          "fragment": "bi v......",
+          "prompt": "Điền chữ còn thiếu để tạo thành từ hoặc cụm từ đúng.",
+          "illustration": {
+            "page": "assets/page-007.jpg",
+            "crop": [
+              202,
+              150,
+              326,
+              256
+            ]
+          },
+          "correct": "e",
+          "solution": "bi ve",
+          "verificationStatus": "verified",
+          "sourcePage": 7,
+          "answerPage": 90
+        },
+        {
+          "id": "R1-T2-Q02",
+          "number": 2,
+          "fragment": "lá m......",
+          "prompt": "Điền chữ còn thiếu để tạo thành từ hoặc cụm từ đúng.",
+          "illustration": {
+            "page": "assets/page-007.jpg",
+            "crop": [
+              515,
+              150,
+              650,
+              250
+            ]
+          },
+          "correct": "e",
+          "solution": "lá me",
+          "verificationStatus": "verified",
+          "sourcePage": 7,
+          "answerPage": 90
+        },
+        {
+          "id": "R1-T2-Q03",
+          "number": 3,
+          "fragment": "quả ....í",
+          "prompt": "Điền chữ còn thiếu để tạo thành từ hoặc cụm từ đúng.",
+          "illustration": {
+            "page": "assets/page-007.jpg",
+            "crop": [
+              220,
+              268,
+              339,
+              385
+            ]
+          },
+          "correct": "b",
+          "solution": "quả bí",
+          "verificationStatus": "verified",
+          "sourcePage": 7,
+          "answerPage": 90
+        },
+        {
+          "id": "R1-T2-Q04",
+          "number": 4,
+          "fragment": "cây tr......",
+          "prompt": "Điền chữ còn thiếu để tạo thành từ hoặc cụm từ đúng.",
+          "illustration": {
+            "page": "assets/page-007.jpg",
+            "crop": [
+              490,
+              266,
+              654,
+              389
+            ]
+          },
+          "correct": "e",
+          "solution": "cây tre",
+          "verificationStatus": "verified",
+          "sourcePage": 7,
+          "answerPage": 90
+        },
+        {
+          "id": "R1-T2-Q05",
+          "number": 5,
+          "fragment": ".....à cháu.",
+          "prompt": "Điền chữ còn thiếu để tạo thành từ hoặc cụm từ đúng.",
+          "illustration": {
+            "page": "assets/page-007.jpg",
+            "crop": [
+              198,
+              400,
+              314,
+              491
+            ]
+          },
+          "correct": "b",
+          "solution": "bà cháu",
+          "verificationStatus": "verified",
+          "sourcePage": 7,
+          "answerPage": 90
+        },
+        {
+          "id": "R1-T2-Q06",
+          "number": 6,
+          "fragment": ".....ẻ ngô.",
+          "prompt": "Điền chữ còn thiếu để tạo thành từ hoặc cụm từ đúng.",
+          "illustration": {
+            "page": "assets/page-007.jpg",
+            "crop": [
+              479,
+              401,
+              608,
+              512
+            ]
+          },
+          "correct": "b",
+          "solution": "bẻ ngô",
+          "verificationStatus": "verified",
+          "sourcePage": 7,
+          "answerPage": 90
+        },
+        {
+          "id": "R1-T2-Q07",
+          "number": 7,
+          "fragment": "......ố em.",
+          "prompt": "Điền chữ còn thiếu để tạo thành từ hoặc cụm từ đúng.",
+          "illustration": {
+            "page": "assets/page-007.jpg",
+            "crop": [
+              199,
+              523,
+              313,
+              638
+            ]
+          },
+          "correct": "b",
+          "solution": "bố em",
+          "verificationStatus": "verified",
+          "sourcePage": 7,
+          "answerPage": 90
+        },
+        {
+          "id": "R1-T2-Q08",
+          "number": 8,
+          "fragment": "con ......ê.",
+          "prompt": "Điền chữ còn thiếu để tạo thành từ hoặc cụm từ đúng.",
+          "illustration": {
+            "page": "assets/page-007.jpg",
+            "crop": [
+              477,
+              523,
+              610,
+              640
+            ]
+          },
+          "correct": "b",
+          "solution": "con bê",
+          "verificationStatus": "verified",
+          "sourcePage": 7,
+          "answerPage": 90
+        },
+        {
+          "id": "R1-T2-Q09",
+          "number": 9,
+          "fragment": "x..... con.",
+          "prompt": "Điền chữ còn thiếu để tạo thành từ hoặc cụm từ đúng.",
+          "illustration": {
+            "page": "assets/page-007.jpg",
+            "crop": [
+              201,
+              644,
+              330,
+              770
+            ]
+          },
+          "correct": "e",
+          "solution": "xe con",
+          "verificationStatus": "verified",
+          "sourcePage": 7,
+          "answerPage": 90
+        },
+        {
+          "id": "R1-T2-Q10",
+          "number": 10,
+          "fragment": "ch..... ô.",
+          "prompt": "Điền chữ còn thiếu để tạo thành từ hoặc cụm từ đúng.",
+          "illustration": {
+            "page": "assets/page-007.jpg",
+            "crop": [
+              477,
+              645,
+              610,
+              772
+            ]
+          },
+          "correct": "e",
+          "solution": "che ô",
+          "verificationStatus": "verified",
+          "sourcePage": 7,
+          "answerPage": 90
+        }
+      ]
+    },
+    {
+      "id": "test-3",
+      "title": "Bài thi số 3",
+      "subtitle": "TRÂU VÀNG UYÊN BÁC",
+      "kind": "sort",
+      "instruction": "Xếp các từ vào nhóm theo dấu thanh. Hãy để những từ không thuộc ba nhóm ở ngoài.",
+      "sourcePage": 7,
+      "sourceImage": "assets/page-007.jpg",
+      "answerPage": 90,
+      "groups": [
+        {
+          "id": "huyen",
+          "label": "Tiếng có dấu huyền",
+          "symbol": "`",
+          "words": [
+            "cà",
+            "bè",
+            "đồ",
+            "gà"
+          ]
+        },
+        {
+          "id": "hoi",
+          "label": "Tiếng có dấu hỏi",
+          "symbol": "?",
+          "words": [
+            "củ",
+            "quả",
+            "bể",
+            "bẻ"
+          ]
+        },
+        {
+          "id": "nga",
+          "label": "Tiếng có dấu ngã",
+          "symbol": "~",
+          "words": [
+            "ngã",
+            "vẽ",
+            "mỡ",
+            "lễ"
+          ]
+        }
+      ],
+      "words": [
+        {
+          "text": "cà",
+          "correctGroup": "huyen"
+        },
+        {
+          "text": "bè",
+          "correctGroup": "huyen"
+        },
+        {
+          "text": "củ",
+          "correctGroup": "hoi"
+        },
+        {
+          "text": "quả",
+          "correctGroup": "hoi"
+        },
+        {
+          "text": "ngã",
+          "correctGroup": "nga"
+        },
+        {
+          "text": "vẽ",
+          "correctGroup": "nga"
+        },
+        {
+          "text": "bé",
+          "correctGroup": null
+        },
+        {
+          "text": "mỡ",
+          "correctGroup": "nga"
+        },
+        {
+          "text": "bố",
+          "correctGroup": null
+        },
+        {
+          "text": "đồ",
+          "correctGroup": "huyen"
+        },
+        {
+          "text": "bí",
+          "correctGroup": null
+        },
+        {
+          "text": "lễ",
+          "correctGroup": "nga"
+        },
+        {
+          "text": "bể",
+          "correctGroup": "hoi"
+        },
+        {
+          "text": "gà",
+          "correctGroup": "huyen"
+        },
+        {
+          "text": "bẻ",
+          "correctGroup": "hoi"
+        }
+      ],
+      "verificationStatus": "verified_from_answer_page"
+    }
+  ],
+  "sourceNotes": [
+    "Bài thi số 1 nằm ở PDF trang 6 (số trang in 5).",
+    "Bài thi số 2 và Bài thi số 3 nằm trên PDF trang 7 (số trang in 6).",
+    "Đáp án của cả ba bài nằm trên PDF trang 90 (số trang in 89).",
+    "Ảnh minh họa là vùng hình được tách riêng từ trang gốc; nội dung câu hỏi và phương án được hiển thị bằng văn bản."
+  ]
+}
